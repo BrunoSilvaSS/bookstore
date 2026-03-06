@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\models\\response\\responseregisterbookjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\models\\response\\responseregisterbookjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\models\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\models\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\models\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\models\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\models\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\models\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|c:\\users\\b0029592\\documents\\estudos\\rocketseat\\bookstore\\bookstore\\repositories\\books.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3247940B-B379-40F6-97F7-BEF6661B59C5}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\repositories\\books.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 109,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Repositories\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "Bookstore\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAcwDoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:46:21.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Program.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Program.cs",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Program.cs",
+              "RelativeToolTip": "Bookstore\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:53:51.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Response\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Models\\Response\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Response\\ApiResponse.cs",
+              "RelativeToolTip": "Bookstore\\Models\\Response\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:47:49.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResponseRegisterBookJson.cs",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Response\\ResponseRegisterBookJson.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Models\\Response\\ResponseRegisterBookJson.cs",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Response\\ResponseRegisterBookJson.cs",
+              "RelativeToolTip": "Bookstore\\Models\\Response\\ResponseRegisterBookJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:47:22.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Models\\Entities\\Book.cs",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Entities\\Book.cs",
+              "RelativeToolTip": "Bookstore\\Models\\Entities\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:41:33.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Entities\\Genre.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Models\\Entities\\Genre.cs",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Models\\Entities\\Genre.cs",
+              "RelativeToolTip": "Bookstore\\Models\\Entities\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:41:31.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "books.json",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Repositories\\books.json",
+              "RelativeDocumentMoniker": "Bookstore\\Repositories\\books.json",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Repositories\\books.json",
+              "RelativeToolTip": "Bookstore\\Repositories\\books.json",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-28T20:30:53.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\b0029592\\Documents\\Estudos\\RocketSeat\\Bookstore\\Bookstore\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Bookstore\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAYwHYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T20:26:59.179Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

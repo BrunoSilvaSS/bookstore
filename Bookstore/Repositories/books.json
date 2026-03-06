@@ -1,0 +1,50 @@
+[
+  {
+    "Id": "9b161ace-8769-4871-baac-8aa4894dce5b",
+    "Title": "pai rico pai pobre",
+    "Author": "teste",
+    "Genre": 1,
+    "Price": 300,
+    "Stock": 1
+  },
+  {
+    "Id": "471b29cd-4878-4ec1-9bfd-7f6a37e12ff8",
+    "Title": "pai rico pai pobre",
+    "Author": "teste",
+    "Genre": 1,
+    "Price": 300,
+    "Stock": 1
+  },
+  {
+    "Id": "a069dcfd-f15b-4afc-bfe9-c91e0b70bbc2",
+    "Title": "pai rico pai pobre",
+    "Author": "teste",
+    "Genre": 1,
+    "Price": 300,
+    "Stock": 1
+  },
+  {
+    "Id": "30f904e4-6f16-4b3d-ac38-21dc29dad16c",
+    "Title": "pai rico pai pobre",
+    "Author": "teste",
+    "Genre": 1,
+    "Price": 300,
+    "Stock": 1
+  },
+  {
+    "Id": "b306856c-4bc7-4004-b384-87268ac9cb26",
+    "Title": "pssasasaas",
+    "Author": "teste",
+    "Genre": 1,
+    "Price": 300,
+    "Stock": 1
+  },
+  {
+    "Id": "a1b58d19-40db-416c-a156-1321027e3170",
+    "Title": "teste",
+    "Author": "teste",
+    "Genre": 2,
+    "Price": 400,
+    "Stock": 1
+  }
+]
